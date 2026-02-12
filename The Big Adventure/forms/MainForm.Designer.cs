@@ -1,6 +1,6 @@
 ﻿namespace The_Big_Adventure
 {
-    partial class Form1
+    partial class MainForm
     {
         /// <summary>
         /// Required designer variable.
@@ -42,6 +42,7 @@
             this.Event.TabIndex = 0;
             this.Event.Text = "Подія";
             this.Event.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.Event.Click += new System.EventHandler(this.Event_Click);
             // 
             // Next
             // 
@@ -66,7 +67,7 @@
             this.Status.Text = "Характеристики";
             this.Status.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // Form1
+            // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -77,7 +78,7 @@
             this.Controls.Add(this.Event);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(230)))), ((int)(((byte)(230)))));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.Name = "Form1";
+            this.Name = "MainForm";
             this.Text = "The Big Adventure";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
